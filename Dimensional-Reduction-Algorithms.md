@@ -36,3 +36,10 @@
   - ParamRepulsor
     - parameterized PaCMAP
     - code: https://github.com/hyhuang00/ParamRepulsor
+
+Note: Most dimensional reduction methods don't work on sparse data, and PCA and UMAP have specifically been used because they can accomodate it. There is a possibility that TabPFN, a foundation model for tabular data, could be used to fill in the DNA of missing values, and allow other dimensional reduction algos to be used.
+
+See:
+- https://news.ycombinator.com/item?id=42653722
+- https://priorlabs.ai/
+- https://www.nature.com/articles/s41586-024-08328-6
