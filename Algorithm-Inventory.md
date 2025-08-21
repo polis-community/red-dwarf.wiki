@@ -1,3 +1,8 @@
+There are 3 main types of algorithms used in Polislike pipelines:
+1. an **imputation** algorithm, for "filling in" all missing values in the vote matrix due to non-voted statements.
+2. a **dimensional reduction** algorithm, for projecting the high-dimensional structure into a 2D/3D plot.
+3. a **clustering** algorithm, for automatically assigning labels to participants, placing them in groups.
+
 - extended dimensional reduction algos of interest
   - [comparison spreadsheet](https://docs.google.com/spreadsheets/d/1_6qrqsc_uCMX7N9A8Llr4Fq-0HvzH1MzbOjLogycnf0/edit?gid=0#gid=0)
   - t-SNE
